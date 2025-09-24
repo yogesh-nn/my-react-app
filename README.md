@@ -16,8 +16,8 @@ Features
 
 * Sort – Sort users by clicking on table headers.
 
-Filter Popup – Advanced filters by multiple fields.
+* Filter Popup – Advanced filters by multiple fields.
 
-Pagination – Choose number of rows per page (10, 25, 50, 100).
+* Pagination – Choose number of rows per page (10, 25, 50, 100).
 
-Responsive Design – Works seamlessly on desktop, tablet, and mobile.
+* Responsive Design – Works seamlessly on desktop, tablet, and mobile.

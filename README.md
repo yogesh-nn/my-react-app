@@ -4,17 +4,17 @@ A responsive React-based web application to view, add, edit, delete, search, sor
 
 Features
 
-User List Table – Displays all users with ID, First Name, Last Name, Email, Department.
+* User List Table – Displays all users with ID, First Name, Last Name, Email, Department.
 
-Add User – Add a new user using a form.
+* Add User – Add a new user using a form.
 
-Edit User – Update details of an existing user.
+* Edit User – Update details of an existing user.
 
-Delete User – Remove a user from the list.
+* Delete User – Remove a user from the list.
 
-Search – Search users by first name, last name, email, or department.
+* Search – Search users by first name, last name, email, or department.
 
-Sort – Sort users by clicking on table headers.
+* Sort – Sort users by clicking on table headers.
 
 Filter Popup – Advanced filters by multiple fields.
 
